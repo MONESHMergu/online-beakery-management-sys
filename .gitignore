@@ -1,0 +1,54 @@
+# Sensitive configuration files
+config/razorpay_config.php
+
+# Database configuration (optional - comment out if you want to include template)
+# config/database.php
+# config/db_connect.php
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# User uploaded files (optional - depending on your needs)
+# images/products/*
+# !images/products/.gitkeep
+
+# PHP temporary files
+*.swp
+*~
+
+# Windows files
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (if you add any frontend build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build directories
+build/
+dist/
